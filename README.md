@@ -1,21 +1,23 @@
-<h1 align="center">Hi, I’m Shubham 👋</h1>
+# Hi, I’m Shubham Porwal 👋
 
-<p align="center"><strong>App &amp; Web Developer</strong> · Learning Java for backend API development</p>
+I’m a **mobile and web developer** with 7 years of experience.  
+I build Android and iOS apps with **React Native** and web apps with **React**.  
+I’m also learning to build the REST APIs behind those apps in Java.
 
-<p align="center">
-  <a href="https://github.com/shubh5555/dev-dashboard-portfolio"><img alt="View my developer dashboard" src="https://img.shields.io/badge/Developer%20Dashboard-176B64?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://github.com/shubh5555?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/Browse%20Repositories-24324A?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
-</p>
+[Explore my portfolio](https://shubh5555.github.io/dev-dashboard-portfolio/) · [Browse my repositories](https://github.com/shubh5555?tab=repositories)
 
-## What I build
+## My stack
 
-I develop mobile apps and web interfaces. I'm building on that experience by learning how to write the Java APIs that power those interfaces.
+| Area | Technologies |
+| --- | --- |
+| Mobile | React Native for Android and iOS |
+| Web | React |
+| Languages | TypeScript and JavaScript |
 
 ## Featured project
 
-**[Developer Dashboard Portfolio](https://github.com/shubh5555/dev-dashboard-portfolio)**  
-A JavaScript portfolio with a dashboard-style interface.
+### [Developer Dashboard Portfolio](https://shubh5555.github.io/dev-dashboard-portfolio/)
 
-## Currently learning
+I built this dashboard with React and JavaScript to bring my mobile projects, web applications, and progress with Java APIs together in one place.
 
-I'm learning to build REST APIs in Java, with a focus on how an endpoint handles a request, validates input, and returns a useful response or error.
+[View the source code](https://github.com/shubh5555/dev-dashboard-portfolio)
